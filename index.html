@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMISSION FORM</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="text-align: center;">
+    <form>
+    <h1><b>ADMISSION FORM FOR ENGINEERING</b></h1>
+    <div>
+        <h2>PERSONNAL INFORMATION</h2>
+        <label><b>full name :</b></label> 
+                <input type="text" name="username" id="name" placeholder="enter your name"  pattern="[A-Z a-z]+" required><br><br>
+        <label><b>date of birth :</b></label>
+                 <input type="date" placeholder="enter date of birth" name="dob"><br><br>
+        <label ><b>gender :</b></label>
+                 <input type="radio" name="gender" value="gender">male
+                     <input type="radio" name="gender">female
+                  <input type="radio" name="gender">other
+         <br><br>
+
+         <label><b>email:</b></label>
+                     <input type="email" name="email" placeholder="enter your working email"><br><br>
+         <label><b>contact number :</b></label>
+                 <input type="tel" name="phone" min="1" max="10" placeholder="xxxxxxxxxx">
+                 <br><br>
+        <label><b>caste:</b></label>
+                    <input type="radio" name="caste">open
+                    <input type="radio" name="caste">BC
+                    <input type="radio" name="caste">SC
+                    <input type="radio" name="caste">SEBC
+                    <hr>
+        <h2><b>CET grade</b></h2>
+        <label>MATH:</label>
+        <input type="text" placeholder="in percentage"><br><br>
+        <label>PHYSICS:</label>
+        <input type="text" placeholder="in percentage"><br><br>
+        <label>CHEMISTRY:</label>
+        <input type="text" placeholder="in percentage"><br><br>
+
+         <br><br>
+         <label><b>select course :</b></label>
+         <select>
+                <option>list of courses</option>
+                <option>mechanical</option>
+                 <option>IT</option>
+                  <option>ENTC</option>
+                   <option>electricall</option>
+         </select><br><br>
+         <label><b>upload photo:</b></label>
+         <input type="file">
+         <br>
+         <br>
+         
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
+</body>
+</html>
